@@ -1,1 +1,1 @@
-# Mening birinchi loyiham
+Bu matn asosiy main tarmog'idan yozildi
